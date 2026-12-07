@@ -48,3 +48,5 @@ You can try it on: https://chundot.itch.io/kings-and-pigs
   - [x] sfx.
 - [x] dialog boxes;
 - [x] save feature.
+
+Developed by chundot | Email: qq783114458@gmail.com​
